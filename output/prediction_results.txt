@@ -1,0 +1,18 @@
+==================================================
+STUDENT PERFORMANCE PREDICTION REPORT
+==================================================
+
+Date & Time: 2026-05-02 11:04:32
+
+DATA SPLIT:
+  Training Data: 31 students (80%)
+  Testing Data:  8 students (20%)
+
+Model Formula: Marks = 1.25 x Score + -15.36
+Testing Accuracy (R²): 0.9865
+Testing MAE: 1.79 marks
+
+Sample Prediction:
+  Hours: 7.0, Attendance: 30.0%
+  Predicted Marks: 43.3
+  Grade: D
